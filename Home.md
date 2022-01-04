@@ -1,1 +1,1 @@
-Welcome to the mo-kai wiki!
+もーかい
